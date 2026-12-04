@@ -1,3 +1,4 @@
+import os
 import requests
 from config_store import get_setting
 
@@ -6,10 +7,10 @@ class LLMError(Exception):
     pass
 
 
-OLLAMA_BASE = "http://localhost:11434"
-OLLAMA_MODEL = "gemma3:1b"
-GROQ_BASE = "https://api.groq.com/openai/v1"
-GROQ_MODEL = "llama-3.1-8b-instant"
+# All values come from the chapter's .env (OLLAMA_BASE, OLLAMA_MODEL, GROQ_BASE, GROQ_MODEL); defaults below.
+OLLAMA_BASE = os.getenv("OLLAMA_BASE", "http://localhost:11434")
+OLLAMA_MODEL = os.getenv("OLLAMA_MODEL", "gemma3:1b")
+GROQ_BASE = os.getenv("GROQ_BASE", "https://api.groq.com/openai/v1")
 
 
 def generate(prompt: str, provider: str | None = None) -> str:
@@ -68,7 +69,7 @@ def _call_groq(prompt: str) -> str:
         resp = requests.post(
             f"{GROQ_BASE}/chat/completions",
             json={
-                "model": GROQ_MODEL,
+                "model": get_setting("groq_model") or "openai/gpt-oss-120b",
                 "messages": [{"role": "user", "content": prompt}],
             },
             headers={

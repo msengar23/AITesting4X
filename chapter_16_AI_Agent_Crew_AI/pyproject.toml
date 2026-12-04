@@ -1,0 +1,23 @@
+[project]
+name = "chapter-16-ai-agent-crew-ai"
+version = "0.1.0"
+description = "CrewAI QA analyst agent tests (Groq LLM)"
+requires-python = ">=3.10,<3.15"
+dependencies = [
+    "allure-pytest>=2.16.2",
+    "crewai>=1.15.44",
+    "crewai-tools[mcp]>=1.15.45",
+    "pytest-playwright>=0.10.0",
+    "python-dotenv>=1.0",
+    "streamlit>=1.65.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["."]
+python_files = ["test_*.py"]
+filterwarnings = ["ignore::DeprecationWarning"]

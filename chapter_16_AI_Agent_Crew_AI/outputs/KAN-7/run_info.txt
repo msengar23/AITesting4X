@@ -1,0 +1,2 @@
+Data source: Jira REST API fallback
+MCP status: BadRequestError: Error code: 400 - {'error': {'message': "Tool call validation failed: tool call validation failed: parameters for tool jira_get_issue did not match schema: errors: [missing properties: 'fields', 'expand', 'comment_limit', 'properties', 'update_history', 'include', 'epic_summary_children', 'max_epic_children', 'use_display_names']", 'type': 'invalid_request_error', 'code': 'tool_use_failed', 'failed_generation': '{"name": "jira_get_issue", "arguments": {\n  "issue_key": "KAN-7"\n}}'}}

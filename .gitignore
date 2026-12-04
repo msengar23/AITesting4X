@@ -27,3 +27,4 @@ Thumbs.db
 *.log
 .idea/
 .vscode/
+chapter_03_Local_TC_Generator/src/config.json
