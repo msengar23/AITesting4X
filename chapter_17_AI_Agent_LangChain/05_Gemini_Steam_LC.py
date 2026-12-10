@@ -1,6 +1,21 @@
 import os
-from dotenv import load_dotenv
+from pathlib import Path
 from langchain.agents import create_agent
+
+
+def load_dotenv():
+    env_file = Path(__file__).resolve().parent / ".env"
+    if not env_file.is_file():
+        return
+
+    for line in env_file.read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        key, value = line.split("=", 1)
+        value = value.strip().strip("\"'")
+        os.environ.setdefault(key.strip().removeprefix("export "), value)
+
 
 load_dotenv()
 

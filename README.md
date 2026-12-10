@@ -23,8 +23,8 @@ Hands-on course materials and projects for **AI-assisted software testing**. Eac
 | `chapter_13_MCP_Basics/` | MCP basics | MCP Inspector notes |
 | `chapter_14_MCP_Create_VIBE/` | MCP servers | TestCreator MCP and TestSkill Finder MCP servers |
 | `chapter_15_Python_PyTest/` | Python and PyTest | Python and PyTest test automation material |
-| `chapter_16_AI_Agent_Crew_AI/` | CrewAI | Coming soon (placeholder) |
-| `chapter_17_AI_Agent_LangChain/` | LangChain | Coming soon (placeholder) |
+| `chapter_16_AI_Agent_Crew_AI/` | CrewAI | Bug triage crew, Jira test plan crew, and a Streamlit app with generated PyTest automation |
+| `chapter_17_AI_Agent_LangChain/` | LangChain | LLM basics (DeepSeek, Ollama, Gemini), tools, structured output, Playwright browser agents, and a multi-story Jira-to-QA pipeline with UI |
 | `chapter_18_AI_Agent_LangGraph/` | LangGraph | Coming soon (placeholder) |
 | `chapter_19_LLM_Eval/` | LLM evaluation | Coming soon (placeholder) |
 | `chapter_20_DeepEval_Basics/` | DeepEval basics | Coming soon (placeholder) |

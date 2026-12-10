@@ -1,0 +1,56 @@
+{
+  "key": "KAN-15",
+  "id": "10152",
+  "title": "[KAN-15] Test the TTA cart",
+  "summary": "Test the TTA cart",
+  "link": "https://vandysengar.atlassian.net/browse/KAN-15",
+  "project": {
+    "id": "10001",
+    "key": "KAN",
+    "name": "VWO"
+  },
+  "type": {
+    "id": "10009",
+    "name": "Task"
+  },
+  "priority": {
+    "id": "3",
+    "name": "Medium"
+  },
+  "status": {
+    "id": "10005",
+    "name": "Idea",
+    "category": "new"
+  },
+  "resolution": "Unresolved",
+  "assignee": {
+    "accountId": "712020:0ebdd15e-bff2-4e26-b9d2-3f0bafe7e4ab",
+    "displayName": "Vandana"
+  },
+  "reporter": {
+    "accountId": "712020:0ebdd15e-bff2-4e26-b9d2-3f0bafe7e4ab",
+    "displayName": "Vandana"
+  },
+  "description": {
+    "targetUrl": "https://app.thetestingacademy.com/playwright/ttacart/",
+    "steps": [
+      "Launch the browser",
+      "Navigate to the login page",
+      "Enter the username \"standard_user\"",
+      "Enter the password \"tta_secret\"",
+      "Click the login button",
+      "Close the browser"
+    ]
+  },
+  "created": "Thu, 10 Dec 2026 23:16:35 +0530",
+  "updated": "Thu, 10 Dec 2026 23:16:37 +0530",
+  "votes": 0,
+  "watches": 1,
+  "labels": [],
+  "attachments": [],
+  "subtasks": [],
+  "customFields": {
+    "development": null,
+    "rank": "0|i0005c:"
+  }
+}

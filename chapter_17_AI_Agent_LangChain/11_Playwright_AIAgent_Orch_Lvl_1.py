@@ -1,9 +1,27 @@
 import asyncio
-from dotenv import load_dotenv
+import os
+import sys
+
+# Windows consoles default to cp1252, which can't print emoji in the agent's report.
+sys.stdout.reconfigure(encoding="utf-8")
+sys.stderr.reconfigure(encoding="utf-8")
+
+
+def load_dotenv():
+    """Load simple KEY=VALUE entries from the .env file."""
+    env_path = os.path.join(os.path.dirname(__file__), ".env")
+    if not os.path.isfile(env_path):
+        return
+    with open(env_path, encoding="utf-8") as env_file:
+        for line in env_file:
+            line = line.strip()
+            if line and not line.startswith("#") and "=" in line:
+                key, value = line.split("=", 1)
+                os.environ.setdefault(key.strip(), value.strip().strip("'\""))
+
 from langchain.agents import create_agent
 from langchain_deepseek import ChatDeepSeek
 from playwright_tools import PLAYWRIGHT_TOOLS
-import os
 
 load_dotenv()
 

@@ -1,7 +1,18 @@
 import os
+from pathlib import Path
 
-from dotenv import load_dotenv
 from langchain.agents import create_agent
+
+
+def load_dotenv():
+    """Load simple KEY=VALUE entries from a local .env file."""
+    for line in Path(".env").read_text(encoding="utf-8").splitlines() if Path(".env").exists() else []:
+        line = line.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        key, value = line.split("=", 1)
+        os.environ.setdefault(key.strip(), value.strip().strip("\"'"))
+
 
 load_dotenv()
 
