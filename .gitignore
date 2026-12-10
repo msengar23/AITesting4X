@@ -28,3 +28,6 @@ Thumbs.db
 .idea/
 .vscode/
 chapter_03_Local_TC_Generator/src/config.json
+
+# Stray screenshots written by agent runs from the repo root
+/screenshots/
